@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Nilanjan, CS student building chat apps and bots">
+<img src="assets/banner.svg" width="100%" alt="Nilanjan, CS student building apps, bots and AI tools">
 
 Hi, I'm Nilanjan. My latest project is **MeshChat**, an open source app that lets phones and PCs chat over Bluetooth, with no internet. I started out building Discord bots.
 
@@ -21,7 +21,9 @@ Hi, I'm Nilanjan. My latest project is **MeshChat**, an open source app that let
 
 <br clear="right">
 
-## Earlier work
+## More projects
+
+**[AI Gap Analyzer](https://github.com/Nilanjan269/Project-scraper)**: helps students find a final-year AI project that isn't overdone. It collects projects from GitHub, arXiv, Devpost and universities, sorts them by topic with Claude or built-in rules, then reports which areas are crowded and which are still open. Built with `Python` and `SQLite`.
 
 **[Discord music bot](https://github.com/Nilanjan269/discord-bot)** (2021): plays music in voice channels, with a queue, repeat modes and audio filters. Built with `JavaScript` and `discord.js`.
 

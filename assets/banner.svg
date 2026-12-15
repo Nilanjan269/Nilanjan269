@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
-  <title id="t">Nilanjan, CS student building chat apps and bots</title>
+  <title id="t">Nilanjan, CS student building apps, bots and AI tools</title>
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
     .link { stroke: #5fb8a5; stroke-width: 2; opacity: .55; }
@@ -10,7 +10,7 @@
   <rect width="1200" height="300" rx="18" fill="#08443c"/>
 
   <text x="70" y="145" font-size="72" font-weight="700" fill="#ffffff">Nilanjan</text>
-  <text x="74" y="198" font-size="30" fill="#c9eee5">CS student building chat apps and bots</text>
+  <text x="74" y="198" font-size="30" fill="#c9eee5">CS student building apps, bots and AI tools</text>
 
   <!-- A small mesh network, with a message travelling across it -->
   <path class="link" d="M760 205 L860 95 L980 175 L1105 80 L1080 235 L980 175 L760 205" fill="none"/>
