@@ -1,79 +1,34 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Nilanjan, CS student building chat apps and bots">
 
-# Hello World <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-### I'm Nilanjan | Discord Bot Developer
+Hi, I'm Nilanjan. My latest project is **MeshChat**, an open source app that lets phones and PCs chat over Bluetooth, with no internet. I started out building Discord bots.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Discord+Bot+Developer;Python+Enthusiast;CS+Student)](https://git.io/typing-svg)
+[![Email](https://img.shields.io/badge/Email-nilanjan269%40gmail.com-0B6B5D?style=flat-square)](mailto:nilanjan269@gmail.com) ![Discord: nilanjan269](https://img.shields.io/badge/Discord-nilanjan269-0B6B5D?style=flat-square&logo=discord&logoColor=white)
 
-<p align="center">
-  <a href="https://github.com/Nilanjan269"><img src="https://komarev.com/ghpvc/?username=Nilanjan269&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/></a>
-  <a href="mailto:nilanjan269@gmail.com"><img src="https://img.shields.io/badge/Email-nilanjan269@gmail.com-red?style=flat&logo=gmail" alt="Email"/></a>
-  <a href="https://discord.com/users/nilanjan269"><img src="https://img.shields.io/badge/Discord-nilanjan269-5865F2?style=flat&logo=discord" alt="Discord"/></a>
-</p>
+## Featured: MeshChat
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nilanjan269&show_icons=true&theme=radical" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nilanjan269&layout=compact&theme=radical" alt="Top Languages" height="165" />
-</div>
+<a href="https://github.com/Nilanjan269/MeshChat"><img src="assets/meshchat.png" width="440" align="right" alt="MeshChat on Windows, showing nearby devices and a group chat"></a>
 
+**Offline group chat for Android and Windows.**
 
-## 🚀 Featured Projects
+- Finds nearby devices over Bluetooth Low Energy
+- Passes messages from device to device to reach further
+- Connects only when the other person accepts
+- Uses its own message protocol, written in both Java and C#
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3>🤖 Discord Bot</h3>
-      <div align="center">
-        <p><strong>Multi-purpose Discord Bot</strong></p>
-        <a href="https://github.com/Nilanjan269/discord-bot"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></a>
-        <a href="https://github.com/Nilanjan269/discord-bot"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-        <p>• Feature-rich Discord bot<br>• Command system with various utilities<br>• Server management capabilities</p>
-      </div>
-    </td>
-  </tr>
-</table>
+`Java` `C#` `WPF` `Bluetooth LE`
 
+**[View the code](https://github.com/Nilanjan269/MeshChat)** · **[Download](https://github.com/Nilanjan269/MeshChat/releases/latest)** · **[Read the protocol](https://github.com/Nilanjan269/MeshChat/blob/main/PROTOCOL.md)**
 
-## 💻 Tech Stack
+<br clear="right">
 
-### 🖥️ Programming Languages
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+## Earlier work
 
-### ⚙️ Frameworks & Libraries
-<p align="center">
-  <img src="https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
+**[Discord music bot](https://github.com/Nilanjan269/discord-bot)** (2021): plays music in voice channels, with a queue, repeat modes and audio filters. Built with `JavaScript` and `discord.js`.
 
-### 🛠️ Development & Infrastructure
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"/>
-</p>
+## Tools I use
 
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet,py,js,html,css,flask,sqlite,git,github,vscode" alt="Java, C#, .NET, Python, JavaScript, HTML, CSS, Flask, SQLite, Git, GitHub and VS Code">
 
-## 📈 GitHub Analytics
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Nilanjan269&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## Get in touch
 
-## 🏆 GitHub Trophies
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Nilanjan269&theme=radical&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
-</p>
-
----
-<div align="center">
-  <img src="[https://profile-counter.glitch.me/Nilanjan269/count.svg](https://komarev.com/ghpvc/?username=Nilanjan269&label=Profile%20Views&color=blueviolet&style=flat)" alt="Visit Counter"/>
-  
-  ### ⭐️ From [Nilanjan269](https://github.com/Nilanjan269)
-</div>
+Have an idea or found a bug? [Open an issue on MeshChat](https://github.com/Nilanjan269/MeshChat/issues) or [send me an email](mailto:nilanjan269@gmail.com). Results from testing MeshChat on different phones and PCs are especially welcome.

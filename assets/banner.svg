@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Nilanjan, CS student building chat apps and bots</title>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .link { stroke: #5fb8a5; stroke-width: 2; opacity: .55; }
+    .node { fill: #0b6b5d; stroke: #9fe3d3; stroke-width: 3; }
+    .message { fill: #ffffff; }
+    @media (prefers-reduced-motion: reduce) { .message { display: none; } }
+  </style>
+  <rect width="1200" height="300" rx="18" fill="#08443c"/>
+
+  <text x="70" y="145" font-size="72" font-weight="700" fill="#ffffff">Nilanjan</text>
+  <text x="74" y="198" font-size="30" fill="#c9eee5">CS student building chat apps and bots</text>
+
+  <!-- A small mesh network, with a message travelling across it -->
+  <path class="link" d="M760 205 L860 95 L980 175 L1105 80 L1080 235 L980 175 L760 205" fill="none"/>
+  <circle class="message" r="6">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M760 205 L860 95 L980 175 L1105 80"/>
+  </circle>
+  <circle class="node" cx="760" cy="205" r="17"/>
+  <circle class="node" cx="860" cy="95" r="13"/>
+  <circle class="node" cx="980" cy="175" r="21"/>
+  <circle class="node" cx="1105" cy="80" r="16"/>
+  <circle class="node" cx="1080" cy="235" r="11"/>
+</svg>
