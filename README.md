@@ -2,7 +2,7 @@
 
 Hi, I'm Nilanjan. My latest project is **MeshChat**, an open source app that lets phones and PCs chat over Bluetooth, with no internet. I started out building Discord bots.
 
-[![Email](https://img.shields.io/badge/Email-nilanjan269%40gmail.com-0B6B5D?style=flat-square)](mailto:nilanjan269@gmail.com) ![Discord: nilanjan269](https://img.shields.io/badge/Discord-nilanjan269-0B6B5D?style=flat-square&logo=discord&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-nilanjan269%40gmail.com-3A3A3A?style=flat-square)](mailto:nilanjan269@gmail.com) ![Discord: nilanjan269](https://img.shields.io/badge/Discord-nilanjan269-3A3A3A?style=flat-square&logo=discord&logoColor=white)
 
 ## Featured: MeshChat
 

@@ -1,16 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
   <title id="t">Nilanjan, CS student building apps, bots and AI tools</title>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#6a6a6a"/>
+      <stop offset="0.5" stop-color="#595959"/>
+      <stop offset="1" stop-color="#262626"/>
+    </linearGradient>
+    <filter color-interpolation-filters="sRGB" id="soft" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter color-interpolation-filters="sRGB" id="rim" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter color-interpolation-filters="sRGB" id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="glow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0" stop-color="#8a8a8a"/>
+      <stop offset="0.8" stop-color="#8a8a8a"/>
+      <stop offset="1" stop-color="#3a3a3a" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
-    .link { stroke: #5fb8a5; stroke-width: 2; opacity: .55; }
-    .node { fill: #0b6b5d; stroke: #9fe3d3; stroke-width: 3; }
+    .link { stroke: #ffffff; stroke-width: 1.5; opacity: .4; }
+    .node { fill: #1a1a1a; stroke: #e6e6e6; stroke-width: 2.5; }
     .message { fill: #ffffff; }
+    .grain { mix-blend-mode: overlay; opacity: .6; }
     @media (prefers-reduced-motion: reduce) { .message { display: none; } }
   </style>
-  <rect width="1200" height="300" rx="18" fill="#08443c"/>
 
-  <text x="70" y="145" font-size="72" font-weight="700" fill="#ffffff">Nilanjan</text>
-  <text x="74" y="198" font-size="30" fill="#c9eee5">CS student building apps, bots and AI tools</text>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#base)"/>
+    <!-- Shadow, glowing edge, then the black wave under it -->
+    <path filter="url(#soft)" fill="#141414" d="M-120 300 C120 215 330 235 480 190 C600 150 640 35 760 35 C890 35 930 150 1010 240 L1060 420 L-120 420 Z"/>
+    <path filter="url(#rim)" fill="none" stroke="url(#glow)" stroke-width="30" d="M-60 322 C150 238 360 285 520 232 C640 190 670 98 760 98 C850 98 870 190 890 330"/>
+    <path filter="url(#rim)" fill="#050505" d="M-60 365 C150 268 370 312 535 258 C655 216 685 124 760 124 C828 124 845 210 858 400 L-60 400 Z"/>
+    <rect class="grain" width="1200" height="300" filter="url(#grain)"/>
+  </g>
+
+  <text x="70" y="138" font-size="72" font-weight="700" fill="#ffffff">Nilanjan</text>
+  <text x="74" y="190" font-size="30" fill="#f2f2f2">CS student building apps, bots and AI tools</text>
 
   <!-- A small mesh network, with a message travelling across it -->
   <path class="link" d="M760 205 L860 95 L980 175 L1105 80 L1080 235 L980 175 L760 205" fill="none"/>
