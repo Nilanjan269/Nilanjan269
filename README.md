@@ -6,13 +6,15 @@ Hi, I'm Nilanjan. My latest project is **MeshChat**, an open source app that let
 
 ## Featured: MeshChat
 
-<a href="https://github.com/Nilanjan269/MeshChat"><img src="assets/meshchat.png" width="440" align="right" alt="MeshChat on Windows, showing nearby devices and a group chat"></a>
+<a href="https://github.com/Nilanjan269/MeshChat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meshchat-dark.png"><img src="assets/meshchat.png" width="440" align="right" alt="MeshChat on Windows, with a map of connected people, a list of nearby devices and a group chat"></picture></a>
 
 **Offline group chat for Android and Windows.**
 
 - Finds nearby devices over Bluetooth Low Energy
 - Passes messages from device to device to reach further
+- Shows a live map of who is connected, and through whom
 - Connects only when the other person accepts
+- Looks the way you want, with themes, accent colours and text sizes
 - Uses its own message protocol, written in both Java and C#
 
 `Java` `C#` `WPF` `Bluetooth LE`
